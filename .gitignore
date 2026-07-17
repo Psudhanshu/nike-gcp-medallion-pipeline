@@ -1,0 +1,16 @@
+# Private credentials (CRITICAL!)
+gcp_credentials.json
+*.json
+
+# Python Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local data directories (We don't want to upload megabytes/gigabytes of mock data)
+data/
+
+# Airflow run files
+airflow/
+*.db
+*.log
